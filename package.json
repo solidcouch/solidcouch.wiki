@@ -1,0 +1,10 @@
+{
+  "name": "solidcouch.wiki",
+  "packageManager": "yarn@4.5.2",
+  "scripts": {
+    "format": "prettier . --write"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
+}
