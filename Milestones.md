@@ -26,6 +26,11 @@
    - [x] Up-to-date code, migrating from CRA to Vite and updating React. https://github.com/solidcouch/solidcouch/pull/125
    - Performance and bug fixes.
    - Enable progressive web app (PWA) functionality for better offline support.
+1. Versioning
+   - Define and implement a versioning system (e.g., x.x.x) to track releases and ensure compatibility across updates.
+   - Display the version within the app.
+   - Figure out how to handle incompatibilities between community instances using different major versions.
+   - Set up and maintain a changelog to document changes and updates across versions.
 1. Cross-Community Data Management
    - Generalize the application to allow users to:
      - Switch seamlessly between their communities.
