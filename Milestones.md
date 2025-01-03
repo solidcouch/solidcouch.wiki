@@ -1,6 +1,48 @@
 # Milestones
 
-## Technical
+## Timeline
+
+2-week cycles, the timeline is tentative, except the date of 1.0.0 release
+
+
+### 2025-01-09 v0.3
+
+- [x] UX - Dark mode
+- [ ] Safe joining community
+  - [ ] inbox service
+  - [ ] app integration (keep (and deprecate) the old append mechanism as a fallback)
+- [ ] Safe leaving community
+- [ ] UX - joining flow
+
+### 2025-01-23 v0.4
+
+- [ ] UX - onboarding flow
+- [ ] UX - show errors when things fail
+- [ ] UX - better design and looks
+
+### 2025-02-06 v0.5
+
+- [ ] UX - theming
+- [ ] improving messages - follow client-to-client spec
+- [ ] improving messages - UX
+- [ ] internationalization
+
+### 2025-02-20 v0.6
+
+- [ ] references
+
+### 2025-03-06 - v1.0.0-rc
+
+### 2025-03-20 - v1.0.0
+
+- safe joining and leaving
+- improved user experience
+- better messaging
+- internationalization
+- fix issues with some data being public (give choice)
+- maybe references
+
+## Technical tasks
 
 1. Improving User Experience and Interface
    - Implement error reporting and user-friendly interactions.
