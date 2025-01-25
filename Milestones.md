@@ -4,13 +4,12 @@
 
 2-week cycles, the timeline is tentative, except the date of 1.0.0 release
 
-
 ### 2025-01-09 v0.3
 
 - [x] UX - Dark mode
-- [ ] Safe joining community
-  - [ ] inbox service
-  - [ ] app integration (keep (and deprecate) the old append mechanism as a fallback)
+- [x] Safe joining community
+  - [x] inbox service
+  - [x] app integration (keep (and deprecate) the old append mechanism as a fallback)
 - [ ] Safe leaving community
 - [ ] UX - joining flow
 
