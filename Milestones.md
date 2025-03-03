@@ -11,7 +11,7 @@
   - [x] inbox service
   - [x] app integration (keep (and deprecate) the old append mechanism as a fallback)
 - [ ] Safe leaving community
-- [ ] UX - joining flow
+- [x] UX - joining flow
 
 ### 2025-01-23 v0.4
 
@@ -24,7 +24,7 @@
 - [ ] UX - theming
 - [ ] improving messages - follow client-to-client spec
 - [ ] improving messages - UX
-- [ ] internationalization
+- [x] internationalization
 
 ### 2025-02-20 v0.6
 
